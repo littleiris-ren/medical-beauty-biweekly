@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>医美好内容双周报</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{min-height:100vh;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;color:#1f2937}
+body{
+  background:linear-gradient(135deg,#7B7BE0 0%,#6B6BD8 50%,#5E5ED0 100%);
+  min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:48px 20px;position:relative;overflow-x:hidden;
+}
+body::before{
+  content:'';position:fixed;inset:0;pointer-events:none;
+  background:
+    radial-gradient(circle at 20% 30%, rgba(255,255,255,0.08) 0%, transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(255,255,255,0.06) 0%, transparent 45%);
+}
+.wrap{width:100%;max-width:680px;position:relative;z-index:1}
+.header{text-align:center;margin-bottom:48px}
+.title{
+  font-size:32px;font-weight:700;color:#fff;letter-spacing:1px;
+  display:inline-flex;align-items:center;gap:14px;
+  text-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+.title-icon{font-size:32px;line-height:1}
+.subtitle{
+  margin-top:14px;font-size:14px;color:rgba(255,255,255,0.78);
+  letter-spacing:2px;font-weight:300;
+}
+.cards{display:flex;flex-direction:column;gap:16px}
+.card{
+  background:#fff;border-radius:18px;padding:22px 26px;
+  display:flex;align-items:center;gap:20px;
+  text-decoration:none;color:inherit;
+  box-shadow:0 10px 30px rgba(40,30,90,0.18);
+  transition:transform 0.25s ease, box-shadow 0.25s ease;
+  cursor:pointer;position:relative;
+}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(40,30,90,0.28)}
+.card:active{transform:translateY(-1px)}
+.card-icon{
+  width:56px;height:56px;border-radius:14px;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  font-size:26px;font-weight:600;color:#fff;
+}
+.card-icon.summer{background:linear-gradient(135deg,#FF9A8B 0%,#FF6B95 100%)}
+.card-icon.notes{background:linear-gradient(135deg,#A78BFA 0%,#7C3AED 100%)}
+.card-icon.search{background:linear-gradient(135deg,#34D399 0%,#10B981 100%)}
+.card-icon svg{width:28px;height:28px;stroke:#fff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.title-icon svg{width:32px;height:32px;stroke:#fff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.card-arrow svg{width:22px;height:22px;stroke:#94a3b8;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round;transition:stroke 0.25s ease}
+.card:hover .card-arrow svg{stroke:#7C3AED}
+.card-body{flex:1;min-width:0}
+.card-title{font-size:17px;font-weight:600;color:#1f2937;margin-bottom:6px;line-height:1.4}
+.card-desc{font-size:13px;color:#9ca3af;line-height:1.5;letter-spacing:0.2px}
+.card-arrow{
+  flex-shrink:0;display:flex;align-items:center;
+  transition:transform 0.25s ease;
+}
+.card:hover .card-arrow{transform:translateX(4px)}
+.footer{
+  margin-top:40px;text-align:center;
+  font-size:12px;color:rgba(255,255,255,0.6);letter-spacing:1.5px;
+}
+@media(max-width:520px){
+  body{padding:32px 16px}
+  .title{font-size:24px;gap:10px}
+  .title-icon{font-size:24px}
+  .subtitle{font-size:12px;letter-spacing:1px}
+  .header{margin-bottom:32px}
+  .card{padding:18px 20px;gap:14px}
+  .card-icon{width:48px;height:48px;border-radius:12px;font-size:22px}
+  .card-title{font-size:15px}
+  .card-desc{font-size:12px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <div class="title">
+      <span class="title-icon"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><rect x="7" y="11" width="3" height="6"/><rect x="12" y="7" width="3" height="10"/><rect x="17" y="13" width="3" height="4"/></svg></span>
+      <span>医美好内容双周报</span>
+    </div>
+    <div class="subtitle">爆款笔记拆解 · 搜索广告策略 · 持续更新</div>
+  </div>
+
+  <div class="cards">
+
+    <a class="card" href="https://fe-platform.xhscdn.com/platform/104101l03214d2jipno06gftbs0270000000000k1dnogm?response-content-type=text%2Fhtml" target="_blank" rel="noopener">
+      <div class="card-icon summer"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></div>
+      <div class="card-body">
+        <div class="card-title">暑期人群内容制作建议</div>
+        <div class="card-desc">暑期人群洞察 · 内容方向 · 创意建议合集</div>
+      </div>
+      <div class="card-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    </a>
+
+    <a class="card" href="https://picasso-private-1251524319.cos.ap-shanghai.myqcloud.com/formula-static/dibp/4o9stsrm/index.html" target="_blank" rel="noopener">
+      <div class="card-icon notes"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg></div>
+      <div class="card-body">
+        <div class="card-title">医美好笔记拆解 · 抄作业</div>
+        <div class="card-desc">V7 · 双周爆款笔记拆解 · 创意策略抄作业册</div>
+      </div>
+      <div class="card-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    </a>
+
+    <a class="card" href="https://fe-platform.xhscdn.com/platform/104101l03214cr6b9nae6gftbs0270000000000i1vhmla?response-content-type=text%2Fhtml" target="_blank" rel="noopener">
+      <div class="card-icon search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg></div>
+      <div class="card-body">
+        <div class="card-title">医美搜索广告笔记内容建议</div>
+        <div class="card-desc">鼻外科 · 祛眼袋 · 祛斑 — 全品项搜索策略合集</div>
+      </div>
+      <div class="card-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    </a>
+
+  </div>
+
+  <div class="footer">小红书医美运营 · 好内容双周报</div>
+</div>
+</body>
+</html>
